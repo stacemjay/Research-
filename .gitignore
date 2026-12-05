@@ -1,0 +1,4 @@
+skills/photo-to-reel/models/
+__pycache__/
+*.mp4
+demo/
